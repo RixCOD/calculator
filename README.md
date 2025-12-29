@@ -5,7 +5,7 @@ Ek clean, sleek aur responsive calculator jo HTML, CSS, aur JavaScript se bana h
 ---
 
 ## 🚀 Live Demo
-![Calculator Preview](Image.png) 
+![Calculator Preview](cal.png) 
 
 
 ## ✨ Features
